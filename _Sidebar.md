@@ -18,6 +18,7 @@
 - [Inteligência](Inteligencia)
 - [Trajeto da coleta](Rastreamento)
 - [Segurança](Seguranca)
+- [Acessibilidade](Acessibilidade)
 - [Implantação](Implantacao)
 - [Observabilidade](Observabilidade)
 - [Desempenho](Desempenho)
