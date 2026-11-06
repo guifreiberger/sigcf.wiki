@@ -14,6 +14,7 @@ Cada arquivo registra uma decisão relevante: o contexto em que foi tomada, o qu
 | [0006](ADR-0006-inteligencia-sem-api-de-ia) | Inteligência por estatística e regressão, sem APIs de IA | Aceita | 27/09/2026 |
 | [0007](ADR-0007-notificacoes-web-push) | Notificações com Web Push e chaves VAPID próprias | Aceita | 27/09/2026 |
 | [0008](ADR-0008-rastreamento-pelo-navegador) | Rastreamento da coleta pelo navegador, com consultas periódicas e OpenStreetMap | Aceita; limitação de segundo plano resolvida pelo 0009 | 04/11/2026 |
-| [0009](ADR-0009-app-android-com-capacitor) | App Android com Capacitor para o trajeto em segundo plano e avisos pelo Firebase | Aceita | 05/11/2026 |
+| [0009](ADR-0009-app-android-com-capacitor) | App Android com Capacitor para o trajeto em segundo plano e avisos pelo Firebase | Aceita; GPS em segundo plano substituído pelo 0010 | 05/11/2026 |
+| [0010](ADR-0010-servico-nativo-de-rastreamento) | Serviço nativo em Java que grava e envia o trajeto no app Android, sem depender da WebView | Aceita | 06/11/2026 |
 
 Para registrar uma decisão nova, copie o formato de um ADR existente, use o próximo número e adicione a linha nesta tabela. Um ADR não é editado depois de aceito: se a decisão mudar, cria-se outro que o substitui.

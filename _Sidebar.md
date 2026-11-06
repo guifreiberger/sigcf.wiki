@@ -14,6 +14,7 @@
   - [0007](ADR-0007-notificacoes-web-push)
   - [0008](ADR-0008-rastreamento-pelo-navegador)
   - [0009](ADR-0009-app-android-com-capacitor)
+  - [0010](ADR-0010-servico-nativo-de-rastreamento)
 - [Modelo de dados](Modelo-de-Dados)
 - [API](API)
 - [Inteligência](Inteligencia)
