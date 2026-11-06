@@ -159,7 +159,7 @@ O relatório de cobertura fica em `coverage/lcov-report/index.html` de cada proj
 | [`docs/seguranca.md`](Seguranca) | Medidas de segurança organizadas pelo OWASP Top 10 e limitações conhecidas |
 | [`docs/rastreamento.md`](Rastreamento) | Trajeto da coleta: envio da posição, cálculo de distância e duração, privacidade e limitações |
 | [`docs/desempenho.md`](Desempenho) | Medição do requisito de 300 ms e teste de volume com 200 mil ordens |
-| [`docs/validacao/`](https://github.com/guifreiberger/sigcf/blob/develop/docs/validacao) | Roteiro de entrevista, questionário e protocolo de teste de usabilidade (SUS) |
+| [`docs/validacao/`](https://github.com/guifreiberger/sigcf/blob/develop/docs/validacao) | Relatório de validação com a Edepel, roteiro de entrevista, questionário e protocolo de teste de usabilidade (SUS) |
 | [`docs/licencas.md`](Licencas) | Licença do projeto e licenças dos componentes de terceiros |
 | [`docs/tcc/atualizacoes-proposta.tex`](https://github.com/guifreiberger/sigcf/blob/develop/docs/tcc/atualizacoes-proposta.tex) | Texto em LaTeX com RFs e RNFs atualizados para a proposta |
 

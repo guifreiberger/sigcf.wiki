@@ -25,6 +25,7 @@
 - [Desempenho](Desempenho)
 - Validação
   - [questionario](Validacao-questionario)
+  - [relatorio validacao](Validacao-relatorio-validacao)
   - [roteiro entrevista](Validacao-roteiro-entrevista)
   - [teste usabilidade](Validacao-teste-usabilidade)
 - [Licenças](Licencas)
