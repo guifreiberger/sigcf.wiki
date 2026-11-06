@@ -13,6 +13,7 @@
   - [0006](ADR-0006-inteligencia-sem-api-de-ia)
   - [0007](ADR-0007-notificacoes-web-push)
   - [0008](ADR-0008-rastreamento-pelo-navegador)
+  - [0009](ADR-0009-app-android-com-capacitor)
 - [Modelo de dados](Modelo-de-Dados)
 - [API](API)
 - [Inteligência](Inteligencia)
